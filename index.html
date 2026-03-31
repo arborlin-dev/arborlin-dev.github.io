@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=https://arborlin-dev.github.io/ctrl-alt-reflect/">
+    <title>arborlin — Redirecting...</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1a2f1a 0%, #2d5016 100%);
+            color: #fff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+        }
+        .tagline {
+            font-style: italic;
+            color: #a8d5a2;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        .loader {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(168, 213, 162, 0.3);
+            border-top-color: #a8d5a2;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1.5rem;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .message {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+        }
+        a {
+            color: #a8d5a2;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s;
+        }
+        a:hover {
+            border-bottom-color: #a8d5a2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="loader"></div>
+        <h1>arborlin</h1>
+        <p class="tagline">Building systems like forests — resilient, interconnected, alive.</p>
+        <p class="message">
+            正在跳转到知识库...<br>
+            <a href="https://arborlin-dev.github.io/ctrl-alt-reflect/">如果没有自动跳转，点击这里</a>
+        </p>
+    </div>
+</body>
+</html>
